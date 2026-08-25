@@ -48,7 +48,7 @@ const INTERESTS_STEP = SLIDES.length;
 
 export function OnboardingSlider({ onComplete }: { onComplete: () => void }) {
   const { width } = useWindowDimensions();
-  const listRef = useRef<FlatList<Slide>>(null);
+  const listRef = useRef<FlatList<Slide | null>>(null);
   const [index, setIndex] = useState(0);
   const [selectedTopics, setSelectedTopics] = useState<string[]>([]);
 
