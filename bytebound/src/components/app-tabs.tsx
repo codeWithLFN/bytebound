@@ -31,7 +31,7 @@ export default function AppTabs() {
 
 function CustomTabBar({ children }: { children: ReactNode }) {
   const scheme = useColorScheme();
-  const colors = Colors[scheme === 'unspecified' ? 'light' : scheme];
+  const colors = Colors[scheme ?? 'light'];
 
   return (
     <View
@@ -51,7 +51,7 @@ function TabButton({
   ...props
 }: TabTriggerSlotProps & { icon: ImageSourcePropType; label: string }) {
   const scheme = useColorScheme();
-  const colors = Colors[scheme === 'unspecified' ? 'light' : scheme];
+  const colors = Colors[scheme ?? 'light'];
 
   return (
     <Pressable {...props} style={({ pressed }) => [styles.tabButton, pressed && styles.pressed]}>

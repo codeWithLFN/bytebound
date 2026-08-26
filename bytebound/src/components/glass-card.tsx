@@ -1,4 +1,3 @@
-import { GlassView } from 'expo-glass-effect';
 import { BlurView } from 'expo-blur';
 import { Platform, StyleSheet, View, type ViewProps } from 'react-native';
 
@@ -27,19 +26,7 @@ export function GlassCard({
   const scheme = useColorScheme();
   const isDark = scheme === 'dark';
 
-  if (Platform.OS === 'ios') {
-    return (
-      <GlassView
-        glassEffectStyle="regular"
-        isInteractive={interactive}
-        style={[{ borderRadius: radius, overflow: 'hidden' }, style]}
-        {...rest}>
-        {children}
-      </GlassView>
-    );
-  }
-
-  if (Platform.OS === 'android') {
+  if (Platform.OS === 'ios' || Platform.OS === 'android') {
     return (
       <BlurView
         intensity={isDark ? 50 : 70}

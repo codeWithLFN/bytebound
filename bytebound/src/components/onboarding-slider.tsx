@@ -196,7 +196,7 @@ export function OnboardingSlider({ onComplete }: { onComplete: () => void }) {
 
 const styles = StyleSheet.create({
   container: {
-    ...StyleSheet.absoluteFill,
+    ...StyleSheet.absoluteFillObject,
     zIndex: 500,
   },
   safeArea: {
