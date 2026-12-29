@@ -4,7 +4,7 @@ Fastify backend API for ByteBound — search books, fetch metadata, and get down
 
 ## API Endpoints
 
-Base URL: `https://bytebound-five.vercel.app/docs`
+Configured deployment base URL: `https://bytebound-five.vercel.app` (Swagger UI: `/docs`). Local API: `http://localhost:3000` after starting the server.
 
 ### Health
 
@@ -38,6 +38,8 @@ Interactive docs: `/docs` (Swagger UI).
 > **Note:** Legacy unversioned paths (`/books/*`, `/links/*`) still work but are hidden from docs. Prefer `/v1/*`.
 
 ## Local Development
+
+The package requires Node.js 20 or newer. Only access content that you are authorized to obtain or distribute.
 
 ```bash
 cd bytebound-backend
